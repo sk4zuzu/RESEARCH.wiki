@@ -13,7 +13,7 @@ There are several functionalities `Virtual Router` brings:
 - `DHCP4` a simple DHCP server implementation (if the usual contextualization doesn't work for you).
 - `DNS` a DNS recursor (to provide DNS to isolated virtual networks).
 
-## TLDR
+## TL;DR
 
 Upon creation a `Virtual Router` is just a resource in OpenNebula it doesn't perform any networking tasks, you must instantiate `VRouter appliance` virtual machines to make anything happen.
 
