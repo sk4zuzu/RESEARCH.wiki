@@ -1,6 +1,6 @@
 # OpenNebula Virtual Router
 
-The `Virtual Router` in OpenNebula is a solution to common problems regarding management of virtual networks. The solution itself consists of two parts: the `VRouter appliance` deployed as a set of virtual machines (which we are describing here), and some important logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
+The `Virtual Router` in OpenNebula is a solution to common problems regarding management of virtual networks. The solution itself consists of two parts: the `VRouter appliance` deployed as a set of virtual machines (which we describe here), and some important logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
 
 There are several functionalities `Virtual Router` brings:
 
