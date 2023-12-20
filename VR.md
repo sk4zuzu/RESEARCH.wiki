@@ -2,11 +2,11 @@
 
 ## Glossary
 
-- `VR` :arrow_right: `Virtual Router`
-- `VM` :arrow_right: `Virtual Machine`
-- `VNET` :arrow_right: `Virtual Network`
 - `NIC` :arrow_right: `Network Interface Card`
 - `VIP` :arrow_right: `Virtual IP` or `Floating IP`
+- `VM` :arrow_right: `Virtual Machine`
+- `VNET` :arrow_right: `Virtual Network`
+- `VR` :arrow_right: `Virtual Router`
 - `VRRP` :arrow_right: `Virtual Router Redundancy Protocol`
 
 ## Introduction
@@ -26,7 +26,7 @@ There are several functionalities the VR brings:
 
 ## TL;DR
 
-Upon creation a `VR` is just a resource in OpenNebula, it doesn't perform any networking-related errands by itself, you must instantiate `VRouter Appliance` virtual machines to make anything happen. Here's a procedure to get you started:
+Upon creation a VR is just a resource in OpenNebula, it doesn't perform any networking-related errands by itself, you must instantiate `VRouter Appliance` virtual machines to make anything happen. Here's a procedure to get you started:
 
 1. Download the `VRouter Appliance`:
 
@@ -45,11 +45,11 @@ Upon creation a `VR` is just a resource in OpenNebula, it doesn't perform any ne
 
 ## Keepalived/Failover
 
-VRRP (protocol) in Keepalived requires a stable network (preferably private), at least one network interface (NIC) and at least one `virtual_router_id` to operate. You can create 0, 1 or multiple `VRouter Appliance` instances, they are all attached to exactly the same virtual networks and contain exactly the same virtual machine template contents (including the `CONTEXT` section).
+VRRP (protocol) in Keepalived requires a stable network (preferably private), at least one network interface (NIC) and at least one `virtual_router_id` to operate. You can create 0, 1 or multiple `VRouter Appliance` instances, they are all attached to exactly the same VNETs and have exactly the same VM template contents (including the `CONTEXT` section).
 
 :warning: **NOTE**: If you want to update multiple, existing VR instances, you have to do it one-by-one.
 
-Upon instantiation OpenNebula (in addition to virtual machine template contents) injects additional contextualization variables:
+Upon instantiation OpenNebula (in addition to VM template contents) injects additional contextualization variables:
 
 - `VROUTER_ID` just the id in OpenNebula's database to identify the VR.
 - `VROUTER_KEEPALIVED_ID` it's the corresponding `virtual_router_id` used by VRRP.
