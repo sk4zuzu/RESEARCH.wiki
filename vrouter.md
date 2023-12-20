@@ -1,10 +1,10 @@
 # OpenNebula Virtual Router
 
-The `Virtual Router` in OpenNebula is a solution to common problems regarding management of virtual networks. The solution itself consists of two parts: the `VRouter appliance` deployed as a set of virtual machines (which we describe here), and some crucial logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
+The `Virtual Router` in OpenNebula is a solution to common problems regarding management of virtual networks. The solution itself consists of two parts: the `VRouter Appliance` deployed as a set of virtual machines (which we describe here), then some crucial logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
 
 There are several functionalities `Virtual Router` brings:
 
-- [`Keepalived/Failover`](#keepalivedfailover) High-Availability for the `VRouter appliance` itself.
+- [`Keepalived/Failover`](#keepalivedfailover) High-Availability for the `VRouter Appliance` itself.
 - `Router4` to fine control routing between your virtual networks.
 - `NAT4` so you can enable your private virtual networks to reach the Internet.
 - `HAProxy` a robust layer4 (TCP) reverse-proxy/load-balancing solution.
@@ -15,6 +15,15 @@ There are several functionalities `Virtual Router` brings:
 
 ## TL;DR
 
-Upon creation a `Virtual Router` is just a resource in OpenNebula it doesn't perform any networking tasks, you must instantiate `VRouter appliance` virtual machines to make anything happen.
+Upon creation a `Virtual Router` is just a resource in OpenNebula, it doesn't perform any networking tasks by itself, you must instantiate `VRouter appliance` virtual machines to make anything happen. Here's a procedure to get you started:
+
+1. Download the `VRouter Appliance`:
+
+```shell
+```
+
+2. Adjust the `Virtual Machine` template to your needs:
+
+3. Create `Virtual Router` instances:
 
 ## Keepalived/Failover
