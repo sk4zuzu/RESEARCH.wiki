@@ -1,8 +1,19 @@
 # OpenNebula Virtual Router
 
-The `Virtual Router` in OpenNebula is a solution to common problems regarding management of virtual networks. The solution itself consists of two parts: the `VRouter Appliance` deployed as a set of virtual machines (which we describe here), then some crucial logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
+## Glossary
 
-There are several functionalities `Virtual Router` brings:
+- `VR` :arrow_right: `Virtual Router`
+- `VM` :arrow_right: `Virtual Machine`
+- `VNET` :arrow_right: `Virtual Network`
+- `NIC` :arrow_right: `Network Interface Card`
+- `VIP` :arrow_right: `Virtual IP` or `Floating IP`
+- `VRRP` :arrow_right: `Virtual Router Redundancy Protocol`
+
+## Introduction
+
+The VR in OpenNebula is a solution to common problems regarding management of VNETs. The solution itself consists of two parts: the `VRouter Appliance` deployed as a set of VMs (which we describe here), then some crucial logic implemented inside the core of OpenNebula (`oned`, `OneGate` and `OneFlow` components).
+
+There are several functionalities the VR brings:
 
 - [`Keepalived/Failover`](#keepalivedfailover) High-Availability for the `VRouter Appliance` itself.
 - `Router4` to fine control routing between your virtual networks.
@@ -15,19 +26,19 @@ There are several functionalities `Virtual Router` brings:
 
 ## TL;DR
 
-Upon creation a `Virtual Router` is just a resource in OpenNebula, it doesn't perform any networking-related errands by itself, you must instantiate `VRouter Appliance` virtual machines to make anything happen. Here's a procedure to get you started:
+Upon creation a `VR` is just a resource in OpenNebula, it doesn't perform any networking-related errands by itself, you must instantiate `VRouter Appliance` virtual machines to make anything happen. Here's a procedure to get you started:
 
 1. Download the `VRouter Appliance`:
 
 ```shell
 ```
 
-2. Adjust the `Virtual Machine` template to meet your needs:
+2. Adjust the VM template to meet your needs:
 
 ```shell
 ```
 
-3. Create `Virtual Router` instances:
+3. Create VR instances:
 
 ```shell
 ```
