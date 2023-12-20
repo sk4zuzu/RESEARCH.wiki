@@ -15,7 +15,7 @@ There are several functionalities `Virtual Router` brings:
 
 ## TL;DR
 
-Upon creation a `Virtual Router` is just a resource in OpenNebula, it doesn't perform any networking tasks by itself, you must instantiate `VRouter appliance` virtual machines to make anything happen. Here's a procedure to get you started:
+Upon creation a `Virtual Router` is just a resource in OpenNebula, it doesn't perform any networking-related errands by itself, you must instantiate `VRouter appliance` virtual machines to make anything happen. Here's a procedure to get you started:
 
 1. Download the `VRouter Appliance`:
 
