@@ -12,3 +12,5 @@ There are several functionalities `Virtual Router` brings:
 - `SDNAT4` a public to private, private to public IP address mapping (SNAT + DNAT).
 - `DHCP4` a simple DHCP server implementation (if the usual contextualization doesn't work for you).
 - `DNS` a DNS recursor (to provide DNS to isolated virtual networks).
+
+## Keepalived/Failover
