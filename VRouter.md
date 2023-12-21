@@ -82,9 +82,12 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## Keepalived/LVS
 
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-|           |         |             |
+| Parameter                       | Default | Description                                                          |
+|---------------------------------|---------|----------------------------------------------------------------------|
+| `ONEAPP_VNF_LB_ENABLED`         | `NO`    | Enable/Disable LB function (`YES/NO`)                                |
+| `ONEAPP_VNF_LB_ONEGATE_ENABLED` | `NO`    | Enable/Disable dynamic real servers via OneGate (`YES/NO`)           |
+| `ONEAPP_VNF_LB_REFRESH_RATE`    | `30`    | Refresh rate between updates of the pool of real servers (`seconds`) |
+| `ONEAPP_VNF_LB_FWMARK_OFFSET`   | `10000` | Default starting firewall mark for LVS/IPVS                          |
 
 ## SDNAT4
 
