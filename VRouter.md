@@ -16,13 +16,13 @@ The VR in OpenNebula is a solution to common problems regarding management of VN
 There are several functionalities the VR brings:
 
 - [`Keepalived/Failover`](#keepalivedfailover) High-Availability for the `VRouter Appliance` itself.
-- `Router4` to fine control routing between your virtual networks.
-- `NAT4` so you can enable your private virtual networks to reach the Internet.
-- `HAProxy` a robust layer4 (TCP) reverse-proxy/load-balancing solution.
-- `Keepalived/LVS` so called layer4 switching, a high-performance load-balancing solution.
-- `SDNAT4` a public to private, private to public IP address mapping (SNAT + DNAT).
-- `DHCP4` a simple DHCP server implementation (if the usual contextualization doesn't work for you).
-- `DNS` a DNS recursor (to provide DNS to isolated virtual networks).
+- [`Router4`](#router4) to fine control routing between your virtual networks.
+- [`NAT4`](#nat4) so you can enable your private virtual networks to reach the Internet.
+- [`HAProxy`](#haproxy) a robust layer4 (TCP) reverse-proxy/load-balancing solution.
+- [`Keepalived/LVS`](#keepalivedlvs) so called layer4 switching, a high-performance load-balancing solution.
+- [`SDNAT4`](#sdnat4) a public to private, private to public IP address mapping (SNAT + DNAT).
+- [`DHCP4`](#dhcp4) a simple DHCP server implementation (if the usual contextualization doesn't work for you).
+- [`DNS`](#dns) a DNS recursor (to provide DNS to isolated virtual networks).
 
 ## TL;DR
 
@@ -55,7 +55,48 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 - `VROUTER_KEEPALIVED_ID` it's the corresponding `virtual_router_id` used by VRRP.
 - `ETHx_VROUTER_IP` a floating IP attached (if requested) to a specific NIC (for example `eth0`).
 
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
 
+## Router4
 
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
 
+## NAT4
 
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
+
+## HAProxy
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
+
+## Keepalived/LVS
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
+
+## SDNAT4
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
+
+## DHCP4
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
+
+## DNS
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+|           |         |             |
