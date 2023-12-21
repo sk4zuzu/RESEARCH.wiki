@@ -63,14 +63,15 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 | Parameter                       | Default  | Description                             |
 |---------------------------------|----------|-----------------------------------------|
-| `ONEAPP_VNF_ROUTER4_ENABLED`    | `NO`     | Enable/disable Router function (YES/NO) |
+| `ONEAPP_VNF_ROUTER4_ENABLED`    | `NO`     | Enable/Disable Router function (YES/NO) |
 | `ONEAPP_VNF_ROUTER4_INTERFACES` | all NICs |  List of routed NICs (<[!]ethX> ...)    |
 
 ## NAT4
 
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-|           |         |             |
+| Parameter                        | Default | Description                                      |
+|----------------------------------|---------|--------------------------------------------------|
+| `ONEAPP_VNF_NAT4_ENABLED`        | `NO`    | Enable/Disable NAT function (YES/NO)             |
+| `ONEAPP_VNF_NAT4_INTERFACES_OUT` | none    | Mandatory: Outgoing NICs for NAT (<[!]ethX> ...) |
 
 ## HAProxy
 
