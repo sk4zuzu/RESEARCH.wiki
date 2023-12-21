@@ -104,7 +104,7 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_HAPROXY_REFRESH_RATE`             | `30`    | Refresh rate between updates of the pool of backends (`seconds`) |
 |                                               |         |                                                                  |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_IP`               | none    | **Mandatory**: Load balanced IP address                          |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | empty   | **Mandatory**: IP port to specify connection                     |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | none    | **Mandatory**: IP port to specify connection                     |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none    | Backend address (`IP or hostname`)                               |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none    | Backend port                                                     |
 |                                               |         |                                                                  |
@@ -123,8 +123,8 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_LB_FWMARK_OFFSET`           | `10000`      | Default starting firewall mark for LVS/IPVS                          |
 |                                         |              |                                                                      |
 | `ONEAPP_VNF_LB[0-9]_IP`                 | none         | **Mandatory**: Load balanced IP address                              |
-| `ONEAPP_VNF_LB[0-9]_PORT`               | empty        | **Mandatory**: IP port to specify connection                         |
-| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | empty        | IP protocol to specify connection (`TCP or UDP`)                     |
+| `ONEAPP_VNF_LB[0-9]_PORT`               | none         | **Mandatory**: IP port to specify connection                         |
+| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | 'TCP`        | IP protocol to specify connection (`TCP or UDP`)                     |
 | `ONEAPP_VNF_LB[0-9]_METHOD`             | `NAT`        | LVS/IPVS method (`NAT or DR`)                                        |
 | `ONEAPP_VNF_LB[0-9]_SCHEDULER`          | `wlc`        | LVS/IPVS scheduler                                                   |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none         | Real server address (`IP or hostname`)                               |
@@ -135,7 +135,6 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 |                                         |              |                                                                      |
 | `ONEGATE_LB[0-9]_IP`                    | none         | **Mandatory**: The load balanced IP address                          |
 | `ONEGATE_LB[0-9]_PORT`                  | none         | **Mandatory**: The load balanced IP port                             |
-| `ONEGATE_LB[0-9]_PROTOCOL`              | none         | The load balanced IP protocol                                        |
 | `ONEGATE_LB[0-9]_SERVER_HOST`           | none         | Real server address (`IP or hostname`)                               |
 | `ONEGATE_LB[0-9]_SERVER_PORT`           | none         | Real server port                                                     |
 | `ONEGATE_LB[0-9]_SERVER_WEIGHT`         | none         | Real server weight                                                   |
