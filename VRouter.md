@@ -114,6 +114,13 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEGATE_HAPROXY_LB[0-9]_SERVER_HOST`         | none    | Backend address (`IP or hostname`)                               |
 | `ONEGATE_HAPROXY_LB[0-9]_SERVER_PORT`         | none    | Backend port                                                     |
 
+```shell
+onegate vm update --data ONEGATE_HAPROXY_LB0_IP=192.168.150.100
+onegate vm update --data ONEGATE_HAPROXY_LB0_PORT=80
+onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_HOST=192.168.101.1
+onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_PORT=8080
+```
+
 ## Keepalived/LVS
 
 | Parameter                               | Default      | Description                                                          |
@@ -141,6 +148,13 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEGATE_LB[0-9]_SERVER_WEIGHT`         | none         | Real server weight                                                   |
 | `ONEGATE_LB[0-9]_SERVER_ULIMIT`         | none         | Real server upper limit on connections                               |
 | `ONEGATE_LB[0-9]_SERVER_LLIMIT`         | none         | Real server lower limit on connections                               |
+
+```shell
+onegate vm update --data ONEGATE_LB0_IP=192.168.150.100
+onegate vm update --data ONEGATE_LB0_PORT=80
+onegate vm update --data ONEGATE_LB0_SERVER_HOST=192.168.101.1
+onegate vm update --data ONEGATE_LB0_SERVER_PORT=8080
+```
 
 ## SDNAT4
 
