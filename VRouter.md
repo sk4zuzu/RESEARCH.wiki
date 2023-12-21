@@ -61,17 +61,17 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## Router4
 
-| Parameter                       | Default  | Description                             |
-|---------------------------------|----------|-----------------------------------------|
-| `ONEAPP_VNF_ROUTER4_ENABLED`    | `NO`     | Enable/Disable Router function (YES/NO) |
-| `ONEAPP_VNF_ROUTER4_INTERFACES` | all NICs |  List of routed NICs (<[!]ethX> ...)    |
+| Parameter                       | Default  | Description                               |
+|---------------------------------|----------|-------------------------------------------|
+| `ONEAPP_VNF_ROUTER4_ENABLED`    | `NO`     | Enable/Disable Router function (`YES/NO`) |
+| `ONEAPP_VNF_ROUTER4_INTERFACES` | all NICs |  List of routed NICs (`<[!]ethX> ...`)    |
 
 ## NAT4
 
-| Parameter                        | Default | Description                                          |
-|----------------------------------|---------|------------------------------------------------------|
-| `ONEAPP_VNF_NAT4_ENABLED`        | `NO`    | Enable/Disable NAT function (YES/NO)                 |
-| `ONEAPP_VNF_NAT4_INTERFACES_OUT` | none    | **Mandatory**: Outgoing NICs for NAT (<[!]ethX> ...) |
+| Parameter                        | Default | Description                                            |
+|----------------------------------|---------|--------------------------------------------------------|
+| `ONEAPP_VNF_NAT4_ENABLED`        | `NO`    | Enable/Disable NAT function (`YES/NO`)                 |
+| `ONEAPP_VNF_NAT4_INTERFACES_OUT` | none    | **Mandatory**: Outgoing NICs for NAT (`<[!]ethX> ...`) |
 
 ## HAProxy
 
@@ -87,11 +87,11 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## SDNAT4
 
-| Parameter                        | Default | Description                                                                |
-|----------------------------------|---------|----------------------------------------------------------------------------|
-| `ONEAPP_VNF_SDNAT4_ENABLED`      | `NO`    | Enable/Disable SNAT/DNAT function (YES/NO)                                 |
-| `ONEAPP_VNF_SDNAT4_INTERFACES`   | none    | **Mandatory**: List of NICs among which to detect mappings (<[!]ethX> ...) |
-| `ONEAPP_VNF_SDNAT4_REFRESH_RATE` | `30`    | Refresh rate between updates of the mapping rules (in seconds)             |
+| Parameter                        | Default | Description                                                                  |
+|----------------------------------|---------|------------------------------------------------------------------------------|
+| `ONEAPP_VNF_SDNAT4_ENABLED`      | `NO`    | Enable/Disable SNAT/DNAT function (`YES/NO`)                                 |
+| `ONEAPP_VNF_SDNAT4_INTERFACES`   | none    | **Mandatory**: List of NICs among which to detect mappings (`<[!]ethX> ...`) |
+| `ONEAPP_VNF_SDNAT4_REFRESH_RATE` | `30`    | Refresh rate between updates of the mapping rules (`in seconds`)             |
 
 ## DHCP4
 
@@ -100,10 +100,10 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_DHCP4_ENABLED`          | `NO`     | Enable/Disable DHCP4 function (`YES/NO`)                          |
 | `ONEAPP_VNF_DHCP4_INTERFACES`       | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                       |
 | `ONEAPP_VNF_DHCP4_AUTHORITATIVE`    | `YES`    | Server authoritativity (`YES/NO`)                                 |
-| `ONEAPP_VNF_DHCP4_LEASE_TIME`       | `3600`   | DHCP lease time (seconds)                                         |
-| `ONEAPP_VNF_DHCP4_DNS`              |          | Default nameservers (IP address)                                  |
-| `ONEAPP_VNF_DHCP4_GATEWAY`          |          | Default gateway (IP address)                                      |
-| `ONEAPP_VNF_DHCP4_MAC2IP_ENABLED`   | `YES`    | Enable/Disable MAC-to-IP translation (YES/NO)                     |
+| `ONEAPP_VNF_DHCP4_LEASE_TIME`       | `3600`   | DHCP lease time (`seconds`)                                       |
+| `ONEAPP_VNF_DHCP4_DNS`              |          | Default nameservers (`IP address`)                                |
+| `ONEAPP_VNF_DHCP4_GATEWAY`          |          | Default gateway (`IP address`)                                    |
+| `ONEAPP_VNF_DHCP4_MAC2IP_ENABLED`   | `YES`    | Enable/Disable MAC-to-IP translation (`YES/NO`)                   |
 | `ONEAPP_VNF_DHCP4_MAC2IP_MACPREFIX` | `02:00`  | 2-bytes OpenNebula MAC prefix for MAC-to-IP translation           |
 |                                     |          |                                                                   |
 | `ONEAPP_VNF_DHCP4_ETHx`             |          | Custom interface subnet/pool range (`<CIDR>:<start IP>-<end IP>`) |
