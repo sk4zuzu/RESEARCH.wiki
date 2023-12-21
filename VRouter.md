@@ -6,6 +6,7 @@
 |--------|---------------|--------------------------------------|
 | `DR`   | :arrow_right: | `Direct Routing`                     |
 | `IPVS` | :arrow_right: | `IP Virtual Server`                  |
+| `LB`   | :arrow_right: | `Load Balancer`                      |
 | `LVS`  | :arrow_right: | `Linux Virtual Server`               |
 | `NIC`  | :arrow_right: | `Network Interface Card`             |
 | `NS`   | :arrow_right: | `Nameserver`                         |
