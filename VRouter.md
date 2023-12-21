@@ -89,7 +89,7 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_HAPROXY_REFRESH_RATE`             | `30`    | Refresh rate between updates of the pool of backends (`seconds`) |
 |                                               |         |                                                                  |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_IP`               | none    | **Mandatory**: Load balanced IP address                          |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | empty   | IP port to specify connection                                    |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | empty   | **Mandatory**: IP port to specify connection                     |
 |                                               |         |                                                                  |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none    | **Mandatory**: Backend address (`IP or hostname`)                |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none    | **Mandatory**: Backend port                                      |
