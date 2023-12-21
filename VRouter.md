@@ -98,21 +98,22 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## HAProxy
 
-| Parameter                                     | Default | Description                                                      |
-|-----------------------------------------------|---------|------------------------------------------------------------------|
-| `ONEAPP_VNF_HAPROXY_ENABLED`                  | `NO`    | Enable/Disable HAProxy function (`YES/NO`)                       |
-| `ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED`          | `NO`    | Enable/Disable dynamic backends via OneGate (`YES/NO`)           |
-| `ONEAPP_VNF_HAPROXY_REFRESH_RATE`             | `30`    | Refresh rate between updates of the pool of backends (`seconds`) |
-|                                               |         |                                                                  |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_IP`               | none    | **Mandatory**: Load balanced IP address                          |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | none    | **Mandatory**: IP port to specify connection                     |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none    | Backend address (`IP or hostname`)                               |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none    | Backend port                                                     |
-|                                               |         |                                                                  |
-| `ONEGATE_HAPROXY_LB[0-9]_IP`                  | none    | **Mandatory**: The load balanced IP address                      |
-| `ONEGATE_HAPROXY_LB[0-9]_PORT`                | none    | **Mandatory**: The load balanced IP port                         |
-| `ONEGATE_HAPROXY_LB[0-9]_SERVER_HOST`         | none    | Backend address (`IP or hostname`)                               |
-| `ONEGATE_HAPROXY_LB[0-9]_SERVER_PORT`         | none    | Backend port                                                     |
+| Parameter                                     | Default | Description                                                       |
+|-----------------------------------------------|---------|---------------------------------------------------=---------------|
+| `ONEAPP_VNF_HAPROXY_ENABLED`                  | `NO`     | Enable/Disable HAProxy function (`YES/NO`)                       |
+| `ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED`          | `NO`     | Enable/Disable dynamic backends via OneGate (`YES/NO`)           |
+| `ONEAPP_VNF_HAPROXY_INTERFACES`               | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                      |
+| `ONEAPP_VNF_HAPROXY_REFRESH_RATE`             | `30`     | Refresh rate between updates of the pool of backends (`seconds`) |
+|                                               |          |                                                                  |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_IP`               | none     | **Mandatory**: Load balanced IP address                          |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | none     | **Mandatory**: IP port to specify connection                     |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none     | Backend address (`IP or hostname`)                               |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none     | Backend port                                                     |
+|                                               |          |                                                                  |
+| `ONEGATE_HAPROXY_LB[0-9]_IP`                  | none     | **Mandatory**: The load balanced IP address                      |
+| `ONEGATE_HAPROXY_LB[0-9]_PORT`                | none     | **Mandatory**: The load balanced IP port                         |
+| `ONEGATE_HAPROXY_LB[0-9]_SERVER_HOST`         | none     | Backend address (`IP or hostname`)                               |
+| `ONEGATE_HAPROXY_LB[0-9]_SERVER_PORT`         | none     | Backend port                                                     |
 
 ```shell
 onegate vm update --data ONEGATE_HAPROXY_LB0_IP=10.2.11.200
@@ -127,6 +128,7 @@ onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_PORT=8080
 |-----------------------------------------|--------------|----------------------------------------------------------------------|
 | `ONEAPP_VNF_LB_ENABLED`                 | `NO`         | Enable/Disable LB function (`YES/NO`)                                |
 | `ONEAPP_VNF_LB_ONEGATE_ENABLED`         | `NO`         | Enable/Disable dynamic real servers via OneGate (`YES/NO`)           |
+| `ONEAPP_VNF_LB_INTERFACES`              | all NICs     | List of NICs to listen on (`<[!]ethX> ...`)                          |
 | `ONEAPP_VNF_LB_REFRESH_RATE`            | `30`         | Refresh rate between updates of the pool of real servers (`seconds`) |
 | `ONEAPP_VNF_LB_FWMARK_OFFSET`           | `10000`      | Default starting firewall mark for LVS/IPVS                          |
 |                                         |              |                                                                      |
