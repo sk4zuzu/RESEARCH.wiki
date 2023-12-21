@@ -90,9 +90,8 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 |                                               |         |                                                                  |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_IP`               | none    | **Mandatory**: Load balanced IP address                          |
 | `ONEAPP_VNF_HAPROXY_LB[0-9]_PORT`             | empty   | **Mandatory**: IP port to specify connection                     |
-|                                               |         |                                                                  |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none    | **Mandatory**: Backend address (`IP or hostname`)                |
-| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none    | **Mandatory**: Backend port                                      |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_HOST` | none    | Backend address (`IP or hostname`)                               |
+| `ONEAPP_VNF_HAPROXY_LB[0-9]_SERVER[0-9]_PORT` | none    | Backend port                                                     |
 |                                               |         |                                                                  |
 | `ONEGATE_HAPROXY_LB[0-9]_IP`                  | none    | **Mandatory**: The load balanced IP address                      |
 | `ONEGATE_HAPROXY_LB[0-9]_PORT`                | none    | **Mandatory**: The load balanced IP port                         |
@@ -109,13 +108,12 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_LB_FWMARK_OFFSET`           | `10000`      | Default starting firewall mark for LVS/IPVS                          |
 |                                         |              |                                                                      |
 | `ONEAPP_VNF_LB[0-9]_IP`                 | none         | **Mandatory**: Load balanced IP address                              |
-| `ONEAPP_VNF_LB[0-9]_PORT`               | empty        | IP port to specify connection                                        |
+| `ONEAPP_VNF_LB[0-9]_PORT`               | empty        | **Mandatory**: IP port to specify connection                         |
 | `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | empty        | IP protocol to specify connection (`TCP or UDP`)                     |
 | `ONEAPP_VNF_LB[0-9]_METHOD`             | `NAT`        | LVS/IPVS method (`NAT or DR`)                                        |
 | `ONEAPP_VNF_LB[0-9]_SCHEDULER`          | `wlc`        | LVS/IPVS scheduler                                                   |
-|                                         |              |                                                                      |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none         | **Mandatory**: Real server address (`IP or hostname`)                |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_PORT`   | none         | **Mandatory**: Real server port                                      |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none         | Real server address (`IP or hostname`)                               |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_PORT`   | none         | Real server port                                                     |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_WEIGHT` | ipvs default | Real server weight                                                   |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_ULIMIT` | ipvs default | Real server upper limit on connections                               |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_LLIMIT` | ipvs default | Real server lower limit on connections                               |
