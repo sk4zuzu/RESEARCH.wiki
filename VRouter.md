@@ -62,23 +62,24 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 - `VROUTER_KEEPALIVED_ID` it's the corresponding `virtual_router_id` used by VRRP.
 - `ETHx_VROUTER_IP` a floating IP attached (if requested) to a specific NIC (for example `eth0`).
 
-| Parameter                             | Default  | Description                                |
-|---------------------------------------|----------|--------------------------------------------|
-| `VROUTER_ID`                          | none     | Global VR ID (`1-255`)                     |
-| `VROUTER_KEEPALIVED_ID`               | `1`      | Global VR ID (`1-255`)                     |
-| `VROUTER_KEEPALIVED_PASSWORD`         | empty    | Global VR password (`max 8 characters`)    |
-| `ETHx_VROUTER_IP`                     | empty    | VIP for ethX                               |
-| `ETHx_VROUTER_MANAGEMENT`             | `NO`     | Set ethX a management interface (`YES/NO`) |
-| `ONEAPP_VROUTER_ETHx_VIP<0-9>`        | empty    | Extra VIPs for ethX                        |
-| `ONEAPP_VNF_KEEPALIVED_INTERFACES`    | all NICs | List of managed NICs (`<[!]ethX> ...`)     |
-| `ONEAPP_VNF_KEEPALIVED_PASSWORD`      | empty    | Global VR password (`max 8 characters`)    |
-| `ONEAPP_VNF_KEEPALIVED_PRIORITY`      | `100`    | Global VR numerical priority               |
-| `ONEAPP_VNF_KEEPALIVED_VRID`          | `1`      | Global VR ID (`1-255`)                     |
-| `ONEAPP_VNF_KEEPALIVED_INTERVAL`      | `1`      | Global advertising interval (`seconds`)    |
-| `ONEAPP_VNF_KEEPALIVED_ETHx_PASSWORD` | empty    | VR password for ethX (`max 8 characters`)  |
-| `ONEAPP_VNF_KEEPALIVED_ETHx_PRIORITY` | `100`    | VR numerical priority for ethX             |
-| `ONEAPP_VNF_KEEPALIVED_ETHx_VRID`     | `1`      | VR ID for ethX (`1-255`)                   |
-| `ONEAPP_VNF_KEEPALIVED_ETHx_INTERVAL` | `1`      | Advertising interval for ethX (`seconds`)  |
+| Parameter                             | Default                        | Description                                         |
+|---------------------------------------|--------------------------------|-----------------------------------------------------|
+| `VROUTER_ID`                          | none                           | VR ID in the database                               |
+| `VROUTER_KEEPALIVED_ID`               | none                           | ID used as **virtual_router_id** (`1-255`)          |
+| `VROUTER_KEEPALIVED_PASSWORD`         | empty                          | Global VR password (`max 8 characters`)             |
+| `ETHx_VROUTER_IP`                     | empty                          | VIP for ethX                                        |
+| `ETHx_VROUTER_MANAGEMENT`             | `NO`                           | Set ethX a management interface (`YES/NO`)          |
+| `ONEAPP_VROUTER_ETHx_VIP<0-9>`        | empty                          | Extra VIPs for ethX                                 |
+|                                       |                                |                                                     |
+| `ONEAPP_VNF_KEEPALIVED_INTERFACES`    | all NICs                       | List of managed NICs (`<[!]ethX> ...`)              |
+| `ONEAPP_VNF_KEEPALIVED_PASSWORD`      | VROUTER_KEEPALIVED_PASSWORD    | Global VR password (`max 8 characters`)             |
+| `ONEAPP_VNF_KEEPALIVED_PRIORITY`      | `100`                          | Global VR numerical priority                        |
+| `ONEAPP_VNF_KEEPALIVED_VRID`          | VROUTER_KEEPALIVED_ID          | ID used as **virtual_router_id** (`1-255`)          |
+| `ONEAPP_VNF_KEEPALIVED_INTERVAL`      | `1`                            | Global advertising interval (`seconds`)             |
+| `ONEAPP_VNF_KEEPALIVED_ETHx_PASSWORD` | ONEAPP_VNF_KEEPALIVED_PASSWORD | VR password for ethX (`max 8 characters`)           |
+| `ONEAPP_VNF_KEEPALIVED_ETHx_PRIORITY` | ONEAPP_VNF_KEEPALIVED_PRIORITY | VR numerical priority for ethX                      |
+| `ONEAPP_VNF_KEEPALIVED_ETHx_VRID`     | ONEAPP_VNF_KEEPALIVED_VRID     | ID used as **virtual_router_id** for ethX (`1-255`) |
+| `ONEAPP_VNF_KEEPALIVED_ETHx_INTERVAL` | ONEAPP_VNF_KEEPALIVED_INTERVAL | Advertising interval for ethX (`seconds`)           |
 
 ## Router4
 
