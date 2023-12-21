@@ -64,7 +64,7 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 | Parameter                             | Default                        | Description                                         |
 |---------------------------------------|--------------------------------|-----------------------------------------------------|
-| `VROUTER_ID`                          | none                           | VR ID in the database                               |
+| `VROUTER_ID`                          | none                           | VR ID in OpenNebula database                        |
 | `VROUTER_KEEPALIVED_ID`               | none                           | ID used as **virtual_router_id** (`1-255`)          |
 | `VROUTER_KEEPALIVED_PASSWORD`         | empty                          | Global VR password (`max 8 characters`)             |
 | `ETHx_VROUTER_IP`                     | empty                          | VIP for ethX                                        |
