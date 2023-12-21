@@ -28,8 +28,8 @@ There are several functionalities the VR brings:
 - [`HAProxy`](#haproxy) a robust layer4 (TCP) reverse-proxy/load-balancing solution.
 - [`Keepalived/LVS`](#keepalivedlvs) so called layer4 switching, a high-performance load-balancing solution.
 - [`SDNAT4`](#sdnat4) a public to private, private to public IP address mapping (SNAT + DNAT).
-- [`DHCP4`](#dhcp4) a simple DHCP server implementation (if the usual contextualization doesn't work for you).
 - [`DNS`](#dns) a DNS recursor (to provide DNS to isolated virtual networks).
+- [`DHCP4`](#dhcp4) a simple DHCP server implementation (if the usual contextualization doesn't work for you).
 
 ## TL;DR
 
@@ -149,6 +149,20 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_SDNAT4_INTERFACES`   | none    | **Mandatory**: List of NICs among which to detect mappings (`<[!]ethX> ...`) |
 | `ONEAPP_VNF_SDNAT4_REFRESH_RATE` | `30`    | Refresh rate between updates of the mapping rules (`seconds`)                |
 
+## DNS
+
+| Parameter                         | Default  | Description                                                                      |
+|-----------------------------------|----------|----------------------------------------------------------------------------------|
+| `ONEAPP_VNF_DNS_ENABLED`          | `NO`     | Enable/Disable DNS function (`YES/NO`)                                           |
+| `ONEAPP_VNF_DNS_INTERFACES`       | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                                      |
+| `ONEAPP_VNF_DNS_MAX_CACHE_TTL`    | `3600`   | Maximum caching time (`seconds`)                                                 |
+| `ONEAPP_VNF_DNS_USE_ROOTSERVERS`  | `YES`    | Use root name servers directly (`YES/NO`)                                        |
+| `ONEAPP_VNF_DNS_NAMESERVERS`      |          | List of upstream NSs to forward queries to (`<IP>[@<PORT>] ...`)                 |
+| `ONEAPP_VNF_DNS_UPSTREAM_TIMEOUT` | `1128`   | Upstream NS connection timeout (`milliseconds`)                                  |
+| `ONEAPP_VNF_DNS_ALLOWED_NETWORKS` |          | Client networks from which is allowed to make queries (`<network>/<prefix> ...`) |
+| `ONEAPP_VNF_DNS_TCP_DISABLED`     | `NO`     | Enable/Disable service over TCP (`YES/NO`)                                       |
+| `ONEAPP_VNF_DNS_UDP_DISABLED`     | `NO`     | Enable/Disable service over UDP (`YES/NO`)                                       |
+
 ## DHCP4
 
 | Parameter                           | Default  | Description                                                       |
@@ -166,17 +180,3 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_DHCP4_ETHx_DNS`         |          | Custom interface pool DNS (`<IP> ...`)                            |
 | `ONEAPP_VNF_DHCP4_ETHx_GATEWAY`     |          | Custom interface pool gateway (`<IP> ...`)                        |
 | `ONEAPP_VNF_DHCP4_ETHx_MTU`         |          | Custom interface pool MTU option (`number`)                       |
-
-## DNS
-
-| Parameter                         | Default  | Description                                                                      |
-|-----------------------------------|----------|----------------------------------------------------------------------------------|
-| `ONEAPP_VNF_DNS_ENABLED`          | `NO`     | Enable/Disable DNS function (`YES/NO`)                                           |
-| `ONEAPP_VNF_DNS_INTERFACES`       | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                                      |
-| `ONEAPP_VNF_DNS_MAX_CACHE_TTL`    | `3600`   | Maximum caching time (`seconds`)                                                 |
-| `ONEAPP_VNF_DNS_USE_ROOTSERVERS`  | `YES`    | Use root name servers directly (`YES/NO`)                                        |
-| `ONEAPP_VNF_DNS_NAMESERVERS`      |          | List of upstream NSs to forward queries to (`<IP>[@<PORT>] ...`)                 |
-| `ONEAPP_VNF_DNS_UPSTREAM_TIMEOUT` | `1128`   | Upstream NS connection timeout (`milliseconds`)                                  |
-| `ONEAPP_VNF_DNS_ALLOWED_NETWORKS` |          | Client networks from which is allowed to make queries (`<network>/<prefix> ...`) |
-| `ONEAPP_VNF_DNS_TCP_DISABLED`     | `NO`     | Enable/Disable service over TCP (`YES/NO`)                                       |
-| `ONEAPP_VNF_DNS_UDP_DISABLED`     | `NO`     | Enable/Disable service over UDP (`YES/NO`)                                       |
