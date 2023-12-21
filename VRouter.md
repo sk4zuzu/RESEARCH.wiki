@@ -48,6 +48,7 @@ Upon creation a VR is just a resource in OpenNebula, it doesn't perform any netw
 3. Create VR instances:
 
 ```shell
+
 ```
 
 ## Keepalived/Failover
