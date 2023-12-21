@@ -2,13 +2,17 @@
 
 ## Glossary
 
-- `NIC` :arrow_right: `Network Interface Card`
-- `NS` :arrow_right: `Nameserver`
-- `VIP` :arrow_right: `Virtual IP` or `Floating IP`
-- `VM` :arrow_right: `Virtual Machine`
-- `VNET` :arrow_right: `Virtual Network`
-- `VR` :arrow_right: `Virtual Router`
-- `VRRP` :arrow_right: `Virtual Router Redundancy Protocol`
+| Term   |               | Meaning                              |
+|--------|---------------|--------------------------------------|
+| `IPVS` | :arrow_right: | `IP Virtual Server`                  |
+| `LVS`  | :arrow_right: | `Linux Virtual Server`               |
+| `NIC`  | :arrow_right: | `Network Interface Card`             |
+| `NS`   | :arrow_right: | `Nameserver`                         |
+| `VIP`  | :arrow_right: | `Virtual IP` or `Floating IP`        |
+| `VM`   | :arrow_right: | `Virtual Machine`                    |
+| `VNET` | :arrow_right: | `Virtual Network`                    |
+| `VR`   | :arrow_right: | `Virtual Router`                     |
+| `VRRP` | :arrow_right: | `Virtual Router Redundancy Protocol` |
 
 ## Introduction
 
