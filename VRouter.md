@@ -64,8 +64,9 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 | Parameter                             | Default  | Description                                |
 |---------------------------------------|----------|--------------------------------------------|
+| `VROUTER_ID`                          | none     | Global VR ID (`1-255`)                     |
 | `VROUTER_KEEPALIVED_ID`               | `1`      | Global VR ID (`1-255`)                     |
-| `VROUTER_KEEPALIVED_PASSWORD          | empty    | Global VR password (`max 8 characters`)    |
+| `VROUTER_KEEPALIVED_PASSWORD`         | empty    | Global VR password (`max 8 characters`)    |
 | `ETHx_VROUTER_IP`                     | empty    | VIP for ethX                               |
 | `ETHx_VROUTER_MANAGEMENT`             | `NO`     | Set ethX a management interface (`YES/NO`) |
 | `ONEAPP_VROUTER_ETHx_VIP<0-9>`        | empty    | Extra VIPs for ethX                        |
