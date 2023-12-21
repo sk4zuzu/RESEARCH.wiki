@@ -45,7 +45,7 @@ Upon creation a VR is just a resource in OpenNebula, it doesn't perform any netw
 
 ## Keepalived/Failover
 
-VRRP (protocol) in Keepalived requires a stable network (preferably private), at least one network interface (NIC) and at least one `virtual_router_id` to operate. You can create 0, 1 or multiple `VRouter Appliance` instances, they are all attached to exactly the same VNETs and have exactly the same VM template contents (including the `CONTEXT` section).
+VRRP in Keepalived requires a stable network (preferably private), at least one network interface (NIC) and at least one `virtual_router_id` to operate. You can create 0, 1 or multiple `VRouter Appliance` instances, they are all attached to exactly the same VNETs and have exactly the same VM template contents (including the `CONTEXT` section).
 
 :warning: **NOTE**: If you want to update multiple, existing VR instances, you have to do it one-by-one.
 
