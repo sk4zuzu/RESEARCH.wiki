@@ -98,7 +98,6 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_LB[0-9]_PORT`       | empty   | IP port to specify connection                                        |
 | `ONEAPP_VNF_LB[0-9]_PROTOCOL`   | empty   | IP protocol to specify connection (`TCP or UDP`)                     |
 | `ONEAPP_VNF_LB[0-9]_METHOD`     | `NAT`   | LVS/IPVS method (`NAT or DR`)                                        |
-| `ONEAPP_VNF_LB[0-9]_TIMEOUT`    | `10`    | Tolerated timeout of any real server for this LB (`seconds`)         |
 | `ONEAPP_VNF_LB[0-9]_SCHEDULER`  | `wlc`   | LVS/IPVS scheduler                                                   |
 
 ## SDNAT4
