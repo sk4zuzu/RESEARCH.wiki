@@ -87,9 +87,11 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## SDNAT4
 
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-|           |         |             |
+| Parameter                        | Default | Description                                                                |
+|----------------------------------|---------|----------------------------------------------------------------------------|
+| `ONEAPP_VNF_SDNAT4_ENABLED`      | `NO`    | Enable/Disable SNAT/DNAT function (YES/NO)                                 |
+| `ONEAPP_VNF_SDNAT4_INTERFACES`   | none    | **Mandatory**: List of NICs among which to detect mappings (<[!]ethX> ...) |
+| `ONEAPP_VNF_SDNAT4_REFRESH_RATE` | `30`    | Refresh rate between updates of the mapping rules (in seconds)             |
 
 ## DHCP4
 
