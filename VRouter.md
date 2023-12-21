@@ -105,6 +105,15 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_WEIGHT` | ipvs default | Real server weight                                                   |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_ULIMIT` | ipvs default | Real server upper limit on connections                               |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_LLIMIT` | ipvs default | Real server lower limit on connections                               |
+|                                         |              |                                                                      |
+| `ONEGATE_LB[0-9]_IP`                    | none         | **Mandatory**: The load balanced IP address                          |
+| `ONEGATE_LB[0-9]_PORT`                  | none         | **Mandatory**: The load balanced IP port                             |
+| `ONEGATE_LB[0-9]_PROTOCOL`              | none         | The load balanced IP protocol                                        |
+| `ONEGATE_LB[0-9]_SERVER_HOST`           | none         | Real server address (`IP or hostname`)                               |
+| `ONEGATE_LB[0-9]_SERVER_PORT`           | none         | Real server port                                                     |
+| `ONEGATE_LB[0-9]_SERVER_WEIGHT`         | none         | Real server weight                                                   |
+| `ONEGATE_LB[0-9]_SERVER_ULIMIT`         | none         | Real server upper limit on connections                               |
+| `ONEGATE_LB[0-9]_SERVER_LLIMIT`         | none         | Real server lower limit on connections                               |
 
 ## SDNAT4
 
