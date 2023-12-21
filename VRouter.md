@@ -3,6 +3,7 @@
 ## Glossary
 
 - `NIC` :arrow_right: `Network Interface Card`
+- `NS` :arrow_right: `Nameserver`
 - `VIP` :arrow_right: `Virtual IP` or `Floating IP`
 - `VM` :arrow_right: `Virtual Machine`
 - `VNET` :arrow_right: `Virtual Network`
@@ -113,6 +114,14 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 
 ## DNS
 
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-|           |         |             |
+| Parameter                         | Default  | Description                                                                      |
+|-----------------------------------|----------|----------------------------------------------------------------------------------|
+| `ONEAPP_VNF_DNS_ENABLED`          | `NO`     | Enable/Disable DNS function (`YES/NO`)                                           |
+| `ONEAPP_VNF_DNS_INTERFACES`       | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                                      |
+| `ONEAPP_VNF_DNS_MAX_CACHE_TTL`    | `3600`   | Maximum caching time (`seconds`)                                                 |
+| `ONEAPP_VNF_DNS_USE_ROOTSERVERS`  | `YES`    | Use root name servers directly (`YES/NO`)                                        |
+| `ONEAPP_VNF_DNS_NAMESERVERS`      |          | List of upstream NSs to forward queries to (`<IP>[@<PORT>] ...`)                 |
+| `ONEAPP_VNF_DNS_UPSTREAM_TIMEOUT` | `1128`   | Upstream NS connection timeout (`milliseconds`)                                  |
+| `ONEAPP_VNF_DNS_ALLOWED_NETWORKS` |          | Client networks from which is allowed to make queries (`<network>/<prefix> ...`) |
+| `ONEAPP_VNF_DNS_TCP_DISABLED`     | `NO`     | Enable/Disable service over TCP (`YES/NO`)                                       |
+| `ONEAPP_VNF_DNS_UDP_DISABLED`     | `NO`     | Enable/Disable service over UDP (`YES/NO`)                                       |
