@@ -99,7 +99,7 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 ## HAProxy
 
 | Parameter                                     | Default | Description                                                       |
-|-----------------------------------------------|---------|---------------------------------------------------=---------------|
+|-----------------------------------------------|---------|-------------------------------------------------------------------|
 | `ONEAPP_VNF_HAPROXY_ENABLED`                  | `NO`     | Enable/Disable HAProxy function (`YES/NO`)                       |
 | `ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED`          | `NO`     | Enable/Disable dynamic backends via OneGate (`YES/NO`)           |
 | `ONEAPP_VNF_HAPROXY_INTERFACES`               | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                      |
