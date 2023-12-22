@@ -124,32 +124,32 @@ onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_PORT=8080
 
 ## Keepalived/LVS
 
-| Parameter                               | Default      | Description                                                          |
-|-----------------------------------------|--------------|----------------------------------------------------------------------|
-| `ONEAPP_VNF_LB_ENABLED`                 | `NO`         | Enable/Disable LB function (`YES/NO`)                                |
-| `ONEAPP_VNF_LB_ONEGATE_ENABLED`         | `NO`         | Enable/Disable dynamic real servers via OneGate (`YES/NO`)           |
-| `ONEAPP_VNF_LB_INTERFACES`              | all NICs     | List of NICs to listen on (`<[!]ethX> ...`)                          |
-| `ONEAPP_VNF_LB_REFRESH_RATE`            | `30`         | Refresh rate between updates of the pool of real servers (`seconds`) |
-| `ONEAPP_VNF_LB_FWMARK_OFFSET`           | `10000`      | Default starting firewall mark for LVS/IPVS                          |
-|                                         |              |                                                                      |
-| `ONEAPP_VNF_LB[0-9]_IP`                 | none         | **Mandatory**: Load balanced IP address                              |
-| `ONEAPP_VNF_LB[0-9]_PORT`               | none         | **Mandatory**: IP port to specify connection                         |
-| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | 'TCP`        | IP protocol to specify connection (`TCP or UDP`)                     |
-| `ONEAPP_VNF_LB[0-9]_METHOD`             | `NAT`        | LVS/IPVS method (`NAT or DR`)                                        |
-| `ONEAPP_VNF_LB[0-9]_SCHEDULER`          | `wlc`        | LVS/IPVS scheduler                                                   |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none         | Real server address (`IP or hostname`)                               |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_PORT`   | none         | Real server port                                                     |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_WEIGHT` | ipvs default | Real server weight                                                   |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_ULIMIT` | ipvs default | Real server upper limit on connections                               |
-| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_LLIMIT` | ipvs default | Real server lower limit on connections                               |
-|                                         |              |                                                                      |
-| `ONEGATE_LB[0-9]_IP`                    | none         | **Mandatory**: The load balanced IP address                          |
-| `ONEGATE_LB[0-9]_PORT`                  | none         | **Mandatory**: The load balanced IP port                             |
-| `ONEGATE_LB[0-9]_SERVER_HOST`           | none         | Real server address (`IP or hostname`)                               |
-| `ONEGATE_LB[0-9]_SERVER_PORT`           | none         | Real server port                                                     |
-| `ONEGATE_LB[0-9]_SERVER_WEIGHT`         | none         | Real server weight                                                   |
-| `ONEGATE_LB[0-9]_SERVER_ULIMIT`         | none         | Real server upper limit on connections                               |
-| `ONEGATE_LB[0-9]_SERVER_LLIMIT`         | none         | Real server lower limit on connections                               |
+| Parameter                               | Default  | Description                                                          |
+|-----------------------------------------|----------|----------------------------------------------------------------------|
+| `ONEAPP_VNF_LB_ENABLED`                 | `NO`     | Enable/Disable LB function (`YES/NO`)                                |
+| `ONEAPP_VNF_LB_ONEGATE_ENABLED`         | `NO`     | Enable/Disable dynamic real servers via OneGate (`YES/NO`)           |
+| `ONEAPP_VNF_LB_INTERFACES`              | all NICs | List of NICs to listen on (`<[!]ethX> ...`)                          |
+| `ONEAPP_VNF_LB_REFRESH_RATE`            | `30`     | Refresh rate between updates of the pool of real servers (`seconds`) |
+| `ONEAPP_VNF_LB_FWMARK_OFFSET`           | `10000`  | Default starting firewall mark for LVS/IPVS                          |
+|                                         |          |                                                                      |
+| `ONEAPP_VNF_LB[0-9]_IP`                 | none     | **Mandatory**: Load balanced IP address                              |
+| `ONEAPP_VNF_LB[0-9]_PORT`               | none     | **Mandatory**: IP port to specify connection                         |
+| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | 'UDP`    | IP protocol to specify connection (`TCP or UDP`)                     |
+| `ONEAPP_VNF_LB[0-9]_METHOD`             | `NAT`    | LVS/IPVS method (`NAT or DR`)                                        |
+| `ONEAPP_VNF_LB[0-9]_SCHEDULER`          | `wlc`    | LVS/IPVS scheduler                                                   |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none     | Real server address (`IP or hostname`)                               |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_PORT`   | none     | Real server port                                                     |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_WEIGHT` | `1`      | Real server weight                                                   |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_ULIMIT` | `0`      | Real server upper limit on connections                               |
+| `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_LLIMIT` | `0`      | Real server lower limit on connections                               |
+|                                         |          |                                                                      |
+| `ONEGATE_LB[0-9]_IP`                    | none     | **Mandatory**: The load balanced IP address                          |
+| `ONEGATE_LB[0-9]_PORT`                  | none     | **Mandatory**: The load balanced IP port                             |
+| `ONEGATE_LB[0-9]_SERVER_HOST`           | none     | Real server address (`IP or hostname`)                               |
+| `ONEGATE_LB[0-9]_SERVER_PORT`           | none     | Real server port                                                     |
+| `ONEGATE_LB[0-9]_SERVER_WEIGHT`         | `1`      | Real server weight                                                   |
+| `ONEGATE_LB[0-9]_SERVER_ULIMIT`         | `0`      | Real server upper limit on connections                               |
+| `ONEGATE_LB[0-9]_SERVER_LLIMIT`         | `0`      | Real server lower limit on connections                               |
 
 ```shell
 onegate vm update --data ONEGATE_LB0_IP=10.2.11.200
