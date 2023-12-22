@@ -115,11 +115,23 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEGATE_HAPROXY_LB[0-9]_SERVER_HOST`         | none     | Backend address (`IP or hostname`)                               |
 | `ONEGATE_HAPROXY_LB[0-9]_SERVER_PORT`         | none     | Backend port                                                     |
 
+```dosini
+CONTEXT = [
+  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200",
+
+  ONEAPP_VNF_HAPROXY_ENABLED         = "YES",
+  ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED = "YES",
+
+  ONEAPP_VNF_HAPROXY_LB0_IP   = "<ONEAPP_VROUTER_ETH0_VIP0>",
+  ONEAPP_VNF_HAPROXY_LB0_PORT = "80"
+]
+```
+
 ```shell
-onegate vm update --data ONEGATE_HAPROXY_LB0_IP=10.2.11.200
-onegate vm update --data ONEGATE_HAPROXY_LB0_PORT=80
-onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_HOST=172.20.0.104
-onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_PORT=8080
+onegate vm update --data "ONEGATE_HAPROXY_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>"
+onegate vm update --data "ONEGATE_HAPROXY_LB0_PORT=80"
+onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_HOST=172.20.0.104"
+onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_PORT=8080"
 ```
 
 ## Keepalived/LVS
@@ -151,11 +163,26 @@ onegate vm update --data ONEGATE_HAPROXY_LB0_SERVER_PORT=8080
 | `ONEGATE_LB[0-9]_SERVER_ULIMIT`         | `0`      | Real server upper limit on connections                               |
 | `ONEGATE_LB[0-9]_SERVER_LLIMIT`         | `0`      | Real server lower limit on connections                               |
 
+```dosini
+CONTEXT = [
+  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200",
+
+  ONEAPP_VNF_LB_ENABLED         = "YES",
+  ONEAPP_VNF_LB_ONEGATE_ENABLED = "YES",
+
+  ONEAPP_VNF_LB0_IP        = "<ONEAPP_VROUTER_ETH0_VIP0>",
+  ONEAPP_VNF_LB0_PORT      = "80",
+  ONEAPP_VNF_LB0_PROTOCOL  = "TCP",
+  ONEAPP_VNF_LB0_METHOD    = "NAT",
+  ONEAPP_VNF_LB0_SCHEDULER = "rr"
+]
+```
+
 ```shell
-onegate vm update --data ONEGATE_LB0_IP=10.2.11.200
-onegate vm update --data ONEGATE_LB0_PORT=80
-onegate vm update --data ONEGATE_LB0_SERVER_HOST=172.20.0.104
-onegate vm update --data ONEGATE_LB0_SERVER_PORT=8080
+onegate vm update --data "ONEGATE_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>"
+onegate vm update --data "ONEGATE_LB0_PORT=80"
+onegate vm update --data "ONEGATE_LB0_SERVER_HOST=172.20.0.104"
+onegate vm update --data "ONEGATE_LB0_SERVER_PORT=8080"
 ```
 
 ## SDNAT4
