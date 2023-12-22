@@ -94,7 +94,7 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | Parameter                        | Default | Description                                            |
 |----------------------------------|---------|--------------------------------------------------------|
 | `ONEAPP_VNF_NAT4_ENABLED`        | `NO`    | Enable/Disable NAT function (`YES/NO`)                 |
-| `ONEAPP_VNF_NAT4_INTERFACES_OUT` | none    | **Mandatory**: Outgoing NICs for NAT (`<[!]ethX> ...`) |
+| `ONEAPP_VNF_NAT4_INTERFACES_OUT` | no NICs | **Mandatory**: Outgoing NICs for NAT (`<[!]ethX> ...`) |
 
 ## HAProxy
 
