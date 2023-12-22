@@ -118,19 +118,19 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 ```dosini
 CONTEXT = [
   ...
-  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200",
+  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200", # Override the first VIP statically.
 
   ONEAPP_VNF_HAPROXY_ENABLED         = "YES",
-  ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED = "YES",
+  ONEAPP_VNF_HAPROXY_ONEGATE_ENABLED = "YES", # Enable "dynamic" load-balancing.
 
-  ONEAPP_VNF_HAPROXY_LB0_IP   = "<ONEAPP_VROUTER_ETH0_VIP0>",
+  ONEAPP_VNF_HAPROXY_LB0_IP   = "<ONEAPP_VROUTER_ETH0_VIP0>", # Interpolate the first VIP.
   ONEAPP_VNF_HAPROXY_LB0_PORT = "80",
   ...
 ]
 ```
 
 ```shell
-onegate vm update --data "ONEGATE_HAPROXY_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>"
+onegate vm update --data "ONEGATE_HAPROXY_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>" # Interpolate the first VIP.
 onegate vm update --data "ONEGATE_HAPROXY_LB0_PORT=80"
 onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_HOST=172.20.0.104"
 onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_PORT=8080"
@@ -168,22 +168,22 @@ onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_PORT=8080"
 ```dosini
 CONTEXT = [
   ...
-  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200",
+  ONEAPP_VROUTER_ETH0_VIP0 = "10.2.11.200", # Override the first VIP statically.
 
   ONEAPP_VNF_LB_ENABLED         = "YES",
-  ONEAPP_VNF_LB_ONEGATE_ENABLED = "YES",
+  ONEAPP_VNF_LB_ONEGATE_ENABLED = "YES", # Enable "dynamic" load-balancing.
 
-  ONEAPP_VNF_LB0_IP        = "<ONEAPP_VROUTER_ETH0_VIP0>",
+  ONEAPP_VNF_LB0_IP        = "<ONEAPP_VROUTER_ETH0_VIP0>", # Interpolate the first VIP.
   ONEAPP_VNF_LB0_PORT      = "80",
   ONEAPP_VNF_LB0_PROTOCOL  = "TCP",
   ONEAPP_VNF_LB0_METHOD    = "NAT",
-  ONEAPP_VNF_LB0_SCHEDULER = "rr",
+  ONEAPP_VNF_LB0_SCHEDULER = "rr", # "Round-robin".
   ...
 ]
 ```
 
 ```shell
-onegate vm update --data "ONEGATE_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>"
+onegate vm update --data "ONEGATE_LB0_IP=<ONEAPP_VROUTER_ETH0_VIP0>" # Interpolate the first VIP.
 onegate vm update --data "ONEGATE_LB0_PORT=80"
 onegate vm update --data "ONEGATE_LB0_SERVER_HOST=172.20.0.104"
 onegate vm update --data "ONEGATE_LB0_SERVER_PORT=8080"
