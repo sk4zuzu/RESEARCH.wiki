@@ -8,6 +8,7 @@
 | `IPVS` | :arrow_right: | `IP Virtual Server`                  |
 | `LB`   | :arrow_right: | `Load Balancer`                      |
 | `LVS`  | :arrow_right: | `Linux Virtual Server`               |
+| `NAT`  | :arrow_right: | `Network Address Translation`        |
 | `NIC`  | :arrow_right: | `Network Interface Card`             |
 | `NS`   | :arrow_right: | `Nameserver`                         |
 | `VIP`  | :arrow_right: | `Virtual IP` or `Floating IP`        |
