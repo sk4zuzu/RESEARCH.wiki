@@ -148,7 +148,7 @@ onegate vm update --data "ONEGATE_HAPROXY_LB0_SERVER_PORT=8080"
 |                                         |          |                                                                      |
 | `ONEAPP_VNF_LB[0-9]_IP`                 | none     | **Mandatory**: Load balanced IP address                              |
 | `ONEAPP_VNF_LB[0-9]_PORT`               | none     | **Mandatory**: IP port to specify connection                         |
-| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | 'UDP`    | IP protocol to specify connection (`TCP or UDP`)                     |
+| `ONEAPP_VNF_LB[0-9]_PROTOCOL`           | `UDP`    | IP protocol to specify connection (`TCP or UDP`)                     |
 | `ONEAPP_VNF_LB[0-9]_METHOD`             | `NAT`    | LVS/IPVS method (`NAT or DR`)                                        |
 | `ONEAPP_VNF_LB[0-9]_SCHEDULER`          | `wlc`    | LVS/IPVS scheduler                                                   |
 | `ONEAPP_VNF_LB[0-9]_SERVER[0-9]_HOST`   | none     | Real server address (`IP or hostname`)                               |
