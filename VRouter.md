@@ -2,20 +2,20 @@
 
 ## Glossary
 
-| Term   |               | Meaning                              |
-|--------|---------------|--------------------------------------|
-| `DR`   | :arrow_right: | `Direct Routing`                     |
-| `IPVS` | :arrow_right: | `IP Virtual Server`                  |
-| `LB`   | :arrow_right: | `Load Balancer`                      |
-| `LVS`  | :arrow_right: | `Linux Virtual Server`               |
-| `NAT`  | :arrow_right: | `Network Address Translation`        |
-| `NIC`  | :arrow_right: | `Network Interface Card`             |
-| `NS`   | :arrow_right: | `Nameserver`                         |
-| `VIP`  | :arrow_right: | `Virtual IP` or `Floating IP`        |
-| `VM`   | :arrow_right: | `Virtual Machine`                    |
-| `VNET` | :arrow_right: | `Virtual Network`                    |
-| `VR`   | :arrow_right: | `Virtual Router`                     |
-| `VRRP` | :arrow_right: | `Virtual Router Redundancy Protocol` |
+| Term   | Meaning                              |
+|--------|--------------------------------------|
+| `DR`   | `Direct Routing`                     |
+| `IPVS` | `IP Virtual Server`                  |
+| `LB`   | `Load Balancer`                      |
+| `LVS`  | `Linux Virtual Server`               |
+| `NAT`  | `Network Address Translation`        |
+| `NIC`  | `Network Interface Card`             |
+| `NS`   | `Nameserver`                         |
+| `VIP`  | `Virtual IP` or `Floating IP`        |
+| `VM`   | `Virtual Machine`                    |
+| `VNET` | `Virtual Network`                    |
+| `VR`   | `Virtual Router`                     |
+| `VRRP` | `Virtual Router Redundancy Protocol` |
 
 ## Introduction
 
@@ -229,3 +229,7 @@ onegate vm update --data "ONEGATE_LB0_SERVER_PORT=8080"
 | `ONEAPP_VNF_DHCP4_ETHx_DNS`         | none     | Custom interface pool DNS (`<IP> ...`)                            |
 | `ONEAPP_VNF_DHCP4_ETHx_GATEWAY`     | none     | Custom interface pool gateway (`<IP> ...`)                        |
 | `ONEAPP_VNF_DHCP4_ETHx_MTU`         | none     | Custom interface pool MTU option (`number`)                       |
+
+
+
+
