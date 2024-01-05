@@ -59,12 +59,6 @@ VRRP in Keepalived requires a stable network (preferably private), at least one 
 > [!NOTE]
 > If you want to update multiple, existing VR instances, you have to do it one-by-one.
 
-Upon instantiation OpenNebula (in addition to VM template contents) injects additional contextualization variables:
-
-- `VROUTER_ID` just the id in OpenNebula's database to identify the VR.
-- `VROUTER_KEEPALIVED_ID` it's the corresponding `virtual_router_id` used by VRRP.
-- `ETHx_VROUTER_IP` a floating IP attached (if requested) to a specific NIC (for example `eth0`).
-
 | Parameter                             | Default                        | Description                                         |
 |---------------------------------------|--------------------------------|-----------------------------------------------------|
 | `VROUTER_ID`                          | none                           | VR ID in OpenNebula database                        |
@@ -83,6 +77,15 @@ Upon instantiation OpenNebula (in addition to VM template contents) injects addi
 | `ONEAPP_VNF_KEEPALIVED_ETHx_PRIORITY` | ONEAPP_VNF_KEEPALIVED_PRIORITY | VR numerical priority for ethX                      |
 | `ONEAPP_VNF_KEEPALIVED_ETHx_VRID`     | ONEAPP_VNF_KEEPALIVED_VRID     | ID used as **virtual_router_id** for ethX (`1-255`) |
 | `ONEAPP_VNF_KEEPALIVED_ETHx_INTERVAL` | ONEAPP_VNF_KEEPALIVED_INTERVAL | Advertising interval for ethX (`seconds`)           |
+
+Upon instantiation OpenNebula (in addition to VM template contents) injects additional contextualization variables:
+
+- `VROUTER_ID` just the id in OpenNebula's database to identify the VR.
+- `VROUTER_KEEPALIVED_ID` it's the corresponding `virtual_router_id` used by VRRP.
+- `ETHx_VROUTER_IP` a floating IP attached (if requested) to a specific NIC (for example `eth0`).
+
+The "floating IP" can be attached by adding `FLOATING_IP = "YES"` to a NIC section inside the VR instance template.
+
 
 ## Router4
 
